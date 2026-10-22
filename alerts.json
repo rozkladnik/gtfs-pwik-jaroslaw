@@ -18,39 +18,39 @@
       },
       "url": null
     },
-    "alert-3": {
-      "id": "alert-3",
-      "route_ids": ["8"],
+    "alert-5": {
+      "id": "alert-5",
+      "route_ids": ["0", "8", "14", "15"],
       "stop_ids": [],
       "cause": "HOLIDAY",
       "effect": "MODIFIED_SERVICE",
-      "start_date": "2026-06-24",
-      "end_date": "2026-08-30",
+      "start_date": "2026-11-01",
+      "end_date": "2026-11-01",
       "header": {
-        "pl-PL": "Zawieszenie wybranych kursów",
-        "en": "Service reductions"
+        "pl-PL": "Wszystkich Świętych",
+        "en": "All Saints' Day"
       },
       "summary": {
-        "pl-PL": "Od poniedziałku 29 czerwca obowiązuje zostaje wakacyjny rozkład jazdy. Na linii 8 zawiesza się następujące kursy: z przystanku KR. JADWIGI o godz. 7:45 oraz z przystanku STAWKI, PĘTLA o godz. 8:10.",
-        "en": "The summer timetable is in effect from Monday, June 29. On Route 8, the following services are suspended: 07:45 from KR. JADWIGI stop and 08:10 from STAWKI, PĘTLA stop."
+        "pl-PL": "Linie 0, 8, 14 i 15 kursują według niedzielnego rozkładu jazdy. Linia 9 kursuje dodatkowo w godzinach 09:35–16:35 według rozkładu na dni robocze.",
+        "en": "Routes 0, 8, 14 and 15 are operating on a Sunday timetable. Route 9 is running additional services between 09:35-16:35 on a weekday schedule."
       },
       "url": null
     },
-    "alert-4": {
-      "id": "alert-4",
-      "route_ids": ["10"],
+    "alert-6": {
+      "id": "alert-6",
+      "route_ids": ["C"],
       "stop_ids": [],
       "cause": "HOLIDAY",
-      "effect": "MODIFIED_SERVICE",
-      "start_date": "2026-06-24",
-      "end_date": "2026-08-30",
+      "effect": "ADDITIONAL_SERVICE",
+      "start_date": "2026-11-01",
+      "end_date": "2026-11-01",
       "header": {
-        "pl-PL": "Zawieszenie wybranych kursów i skrócona trasa",
-        "en": "Service reductions and shortened route "
+        "pl-PL": "Wszystkich Świętych",
+        "en": "All Saints' Day"
       },
       "summary": {
-        "pl-PL": "Od poniedziałku 29 czerwca obowiązuje wakacyjny rozkład jazdy. Linia 10 nie będzie obsługiwać miejscowości Leżachów i będzie kończyć na przystanku KOSTKÓW, PĘTLA. Zawiesza się następujące kursy: z przystanku KR. JADWIGI o godz. 11:10, 17:20 i 19:25 oraz z przystanku KOSTKÓW, PĘTLA o godz. 11:45, 17:50 i 19:55.",
-        "en": "The summer timetable is in effect from Monday, June 29. Route 10 won't serve Leżachów village and will terminate at KOSTKÓW, PĘTLA. In addition, the following services are suspended: from KR. JADWIGI stop at 11:10, 17:20 and 19:25, and from KOSTKÓW, PĘTLA stop at 11:45, 17:50 and 19:55."
+        "pl-PL": "W godzinach 08:20–18:00 uruchomiona zostanie dodatkowa Linia Specjalna na trasie: Munina Cmentarz - Centrum Przesiadkowe - Krakowska Cmentarz - Rondo gen. Szymańskiego",
+        "en": "Between 08:20 and 18:00, an additional Special Line will operate on the following route: Munina Cmentarz (Cemetery) - Centrum Przesiadkowe - Krakowska Cmentarz (Cemetery) - Rondo gen. Szymańskiego (Szymański's Roundabout)."
       },
       "url": null
     }
