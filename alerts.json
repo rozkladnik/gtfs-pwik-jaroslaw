@@ -9,29 +9,29 @@
       "start_date": "2026-04-20",
       "end_date": null,
       "header": {
-        "pl-PL": "Przebudowa ulicy Misztale",
+        "pl": "Przebudowa ulicy Misztale",
         "en": "Roadworks on Misztale Street"
       },
       "summary": {
-        "pl-PL": "W związku z przebudową ulicy Misztale, do odwołania zawiesza się funkcjonowanie przystanków MISZTALE / WODNA I oraz MISZTALE PĘTLA. Tymczasowym przystankiem krańcowym dla linii 14 zostaje przystanek MISZTALE II",
+        "pl": "W związku z przebudową ulicy Misztale, do odwołania zawiesza się funkcjonowanie przystanków MISZTALE / WODNA I oraz MISZTALE PĘTLA. Tymczasowym przystankiem krańcowym dla linii 14 zostaje przystanek MISZTALE II",
         "en": "Due to roadworks on Misztale Street, Route 14 is running a shortened service and will terminate at MISZTALE II. Bus stops MISZTALE / WODNA I and MISZTALE PĘTLA are suspended until further notice."
       },
       "url": null
     },
     "alert-5": {
       "id": "alert-5",
-      "route_ids": ["0", "8", "14", "15"],
+      "route_ids": ["0", "8", "9", "14", "15"],
       "stop_ids": [],
       "cause": "HOLIDAY",
       "effect": "MODIFIED_SERVICE",
       "start_date": "2026-11-01",
       "end_date": "2026-11-01",
       "header": {
-        "pl-PL": "Wszystkich Świętych",
+        "pl": "Wszystkich Świętych",
         "en": "All Saints' Day"
       },
       "summary": {
-        "pl-PL": "Linie 0, 8, 14 i 15 kursują według niedzielnego rozkładu jazdy. Linia 9 kursuje dodatkowo w godzinach 09:35–16:35 według rozkładu na dni robocze.",
+        "pl": "Linie 0, 8, 14 i 15 kursują według niedzielnego rozkładu jazdy. Linia 9 kursuje dodatkowo w godzinach 09:35–16:35 według rozkładu na dni robocze.",
         "en": "Routes 0, 8, 14 and 15 are operating on a Sunday timetable. Route 9 is running additional services between 09:35-16:35 on a weekday schedule."
       },
       "url": null
@@ -45,12 +45,29 @@
       "start_date": "2026-11-01",
       "end_date": "2026-11-01",
       "header": {
-        "pl-PL": "Wszystkich Świętych",
+        "pl": "Wszystkich Świętych",
         "en": "All Saints' Day"
       },
       "summary": {
-        "pl-PL": "W godzinach 08:20–18:00 uruchomiona zostanie dodatkowa Linia Specjalna na trasie: Munina Cmentarz - Centrum Przesiadkowe - Krakowska Cmentarz - Rondo gen. Szymańskiego",
+        "pl": "W godzinach 08:20–18:00 uruchomiona zostanie dodatkowa Linia Specjalna na trasie: Munina Cmentarz - Centrum Przesiadkowe - Krakowska Cmentarz - Rondo gen. Szymańskiego",
         "en": "Between 08:20 and 18:00, an additional Special Line will operate on the following route: Munina Cmentarz (Cemetery) - Centrum Przesiadkowe - Krakowska Cmentarz (Cemetery) - Rondo gen. Szymańskiego (Szymański's Roundabout)."
+      },
+      "url": null
+    },
+    "alert-7": {
+      "id": "alert-7",
+      "route_ids": [],
+      "stop_ids": ["Jar_Lotn_01"],
+      "cause": "",
+      "effect": "NO_SERVICE",
+      "start_date": "2026-11-02",
+      "header": {
+        "pl": "Likwidacja przystanku Lotników I",
+        "en": "Closure of Lotników I stop"
+      },
+      "summary": {
+        "pl": "W związku z nową organizacją ruchu przystanek Lotników I zostaje zlikwidowany.",
+        "en": "Due to a new traffic organisation, the Lotników I stop is permanently closed."
       },
       "url": null
     }
