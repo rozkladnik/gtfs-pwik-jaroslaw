@@ -9,48 +9,12 @@
       "start_date": "2026-04-20",
       "end_date": null,
       "header": {
-        "pl": "Przebudowa ulicy Misztale",
-        "en": "Roadworks on Misztale Street"
+        "pl": "Trasa skrócona",
+        "en": "Shortened service"
       },
       "summary": {
-        "pl": "W związku z przebudową ulicy Misztale, do odwołania zawiesza się funkcjonowanie przystanków MISZTALE / WODNA I oraz MISZTALE PĘTLA. Tymczasowym przystankiem krańcowym dla linii 14 zostaje przystanek MISZTALE II",
-        "en": "Due to roadworks on Misztale Street, Route 14 is running a shortened service and will terminate at MISZTALE II. Bus stops MISZTALE / WODNA I and MISZTALE PĘTLA are suspended until further notice."
-      },
-      "url": null
-    },
-    "alert-5": {
-      "id": "alert-5",
-      "route_ids": ["0", "8", "9", "14", "15"],
-      "stop_ids": [],
-      "cause": "HOLIDAY",
-      "effect": "MODIFIED_SERVICE",
-      "start_date": "2026-11-01",
-      "end_date": "2026-11-01",
-      "header": {
-        "pl": "Wszystkich Świętych",
-        "en": "All Saints' Day"
-      },
-      "summary": {
-        "pl": "Linie 0, 8, 14 i 15 kursują według niedzielnego rozkładu jazdy. Linia 9 kursuje dodatkowo w godzinach 09:35–16:35 według rozkładu na dni robocze.",
-        "en": "Routes 0, 8, 14 and 15 are operating on a Sunday timetable. Route 9 is running additional services between 09:35-16:35 on a weekday schedule."
-      },
-      "url": null
-    },
-    "alert-6": {
-      "id": "alert-6",
-      "route_ids": ["C"],
-      "stop_ids": [],
-      "cause": "HOLIDAY",
-      "effect": "ADDITIONAL_SERVICE",
-      "start_date": "2026-11-01",
-      "end_date": "2026-11-01",
-      "header": {
-        "pl": "Wszystkich Świętych",
-        "en": "All Saints' Day"
-      },
-      "summary": {
-        "pl": "W godzinach 08:20–18:00 uruchomiona zostanie dodatkowa Linia Specjalna na trasie: Munina Cmentarz - Centrum Przesiadkowe - Krakowska Cmentarz - Rondo gen. Szymańskiego",
-        "en": "Between 08:20 and 18:00, an additional Special Line will operate on the following route: Munina Cmentarz (Cemetery) - Centrum Przesiadkowe - Krakowska Cmentarz (Cemetery) - Rondo gen. Szymańskiego (Szymański's Roundabout)."
+        "pl": "W związku z przebudową ul. Misztale linia 14 kursuje na trasie skróconej. Przystanki Misztale i Misztale Pętla są nieobsługiwane, a przystankiem krańcowym jest Starosanowa Plac Zabaw.",
+        "en": "Due to roadworks on Misztale Street, route 14 is operating a shortened service. Bus stops Misztale and Misztale Pętla are not served, and Starosanowa Plac Zabaw serves as the terminus."
       },
       "url": null
     },
@@ -68,6 +32,41 @@
       "summary": {
         "pl": "W związku z nową organizacją ruchu przystanek Lotników I zostaje zlikwidowany.",
         "en": "Due to a new traffic organisation, the Lotników I stop is permanently closed."
+      },
+      "url": null
+    },
+    "alert-8": {
+      "id": "alert-8",
+      "route_ids": [],
+      "stop_ids": ["Jar_Konf_01"],
+      "cause": "",
+      "effect": "NO_SERVICE",
+      "start_date": "2026-11-16",
+      "header": {
+        "pl": "Zawieszenie przystanku",
+        "en": "Suspension of stop"
+      },
+      "summary": {
+        "pl": "W związku z pracami drogowymi na skrzyżowaniu ulic Konfederackiej i Skarbowskiego, przystanek zostaje zawieszony do odwołania.",
+        "en": "Due to roadworks at the junction of Konfederacka and Skarbowskiego , the stop is suspended until further notice."
+      },
+      "url": null
+    },
+    "alert-9": {
+      "id": "f21d3ce9dadbf74e33bf99cd8078c64e",
+      "route_ids": ["0"],
+      "stop_ids": [],
+      "cause": "CONSTRUCTION",
+      "effect": "DETOUR",
+      "start_date": "2026-11-16",
+      "end_date": null,
+      "header": {
+        "pl": "Trasa skrócona",
+        "en": "Shortened service"
+      },
+      "summary": {
+        "pl": "W związku z pracami drogowymi na skrzyżowaniu ulic Konfederackiej i Skarbowskiego linia 0 kursuje na trasie skróconej. Przystanek Konfederacka / Skarbowskiego jest wyłączony z obsługi, a kursy zaczynają i kończą się na przystanku Osiedle Piłsudskiego.",
+        "en": "Due to roadworks at the junction of Konfederacka and Skarbowskiego, route 0 is operating a shortened service. The Konfederacka / Skarbowskiego stop is not served, and all trips will start and terminate at Osiedle Piłsudskiego."
       },
       "url": null
     }
