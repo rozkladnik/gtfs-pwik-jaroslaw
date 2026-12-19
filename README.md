@@ -2,9 +2,9 @@
 GTFS Schedule for Jarosławska Komunikacja Miejska.
 
 ## Used by:
-[Transit](https://transitapp.com/)
-[zbiorkom.live](https://zbiorkom.live/jaroslaw)
-[CzyPrzyjedzie](https://czyprzyjedzie.eu/jaroslaw/)
+- [Transit](https://transitapp.com/)
+- [zbiorkom.live](https://zbiorkom.live/jaroslaw)
+- [CzyPrzyjedzie](https://czyprzyjedzie.eu/jaroslaw/)
 
 ## Supported features:
 - Agency (agency.txt)
